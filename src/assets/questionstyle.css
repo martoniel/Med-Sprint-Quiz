@@ -1,0 +1,36 @@
+  /* // const [count, setCount] = useState(0)
+ 
+  // const {currentQuestion, setCurrentQuestion} = useState(0);
+//   // const {answers, setAnswers} = useState([]);
+//   const {showResult, setShowResult} = useState(false);
+//   const {showInfoBox, setShowInfoBox} = useState(false);
+//   const {showQuestions, setShowQuestions} = useState(false)
+
+
+// const startQuiz = () => setShowInfoBox(true)
+
+// const start = () => setShowQuestions(true)
+
+// // const handleAnswers = (isCorrect) => {
+//   // const newAnswers = [...answers, isCorrect ? 1 : 0];
+
+//   // setAnswers(newAnswers);
+
+//   if (currentQuestion >= Questions.length -1)(
+//     setShowResult(true)
+//   ); else (
+//     setCurrentQuestion(currentQuestion + 1)
+//   )
+
+
+// const restartQuiz = () => {
+//   setCurrentQuestion(0)
+//   // setAnswers([])
+//   setShowResult(false)
+//   setShowQuestions(true)
+
+
+// const [selectedAnswer, setSelectedAnswer] = useState(null);
+// const [score, setScore] = useState(0);
+// const [isFinished, setIsFinished] = useState(false);
+// const [showFeedback, setShowFeedback] = useState(null); */
